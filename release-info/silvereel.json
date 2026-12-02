@@ -22,11 +22,11 @@
       "released_at": "02/12/2026 11:16:03"
     },
     {
-      "release_notes_path": "https://github.com/Silver-Eel-Technology/silvereel-terraform/tree/master/releases-notes/release-2.31.4.md",
-      "release_name": "release-2.31.4",
+      "release_notes_path": "https://github.com/Silver-Eel-Technology/silvereel-terraform/tree/master/releases-notes/release-2.31.4-oidc-test.md",
+      "release_name": "release-2.31.4-oidc-test",
       "variation": "silvereel",
       "env": "qa2",
-      "released_at": "02/12/2026 07:55:39"
+      "released_at": "02/12/2026 11:45:19"
     }
   ]
 }
