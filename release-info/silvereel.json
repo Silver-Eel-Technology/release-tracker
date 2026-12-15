@@ -8,11 +8,11 @@
       "released_at": "11/02/2022 11:42:49"
     },
     {
-      "release_notes_path": "https://github.com/Silver-Eel-Technology/silvereel-terraform/tree/master/releases-notes/release-2.32.0.md",
-      "release_name": "release-2.32.0",
+      "release_notes_path": "https://github.com/Silver-Eel-Technology/silvereel-terraform/tree/master/releases-notes/release-2.32.1.md",
+      "release_name": "release-2.32.1",
       "variation": "silvereel",
       "env": "uat",
-      "released_at": "10/12/2026 08:00:11"
+      "released_at": "15/12/2026 09:59:50"
     },
     {
       "release_notes_path": "https://github.com/Silver-Eel-Technology/silvereel-terraform/tree/master/releases-notes/release-2.31.8.md",
